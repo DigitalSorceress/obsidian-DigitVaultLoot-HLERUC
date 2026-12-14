@@ -2,7 +2,7 @@
 
 ![DigitVaultLoot-HLERUC](screenshot.png)
 
-A dark Obsidian theme on a cool slate gray, with heading colors inspired by loot-rarity colors.
+Dark slate theme with loot-rarity headings, from that game set in Azeroth.
 PDF export prints dark text on white.
 
 | Heading | Rarity | Color |
