@@ -22,7 +22,7 @@ The theme loads nothing from the network. It uses these fonts if installed, and 
 - Share Tech Mono (headings)
 
 ## AI disclosure
-Claude Code was used to plan, organize, build and do initial testing of this theme. The theme itself, and the decisions on colors and fonts are mine. I use these themes daily.
+Claude Code was used to plan, organize, build and do initial testing of this theme. The theme itself, and the decisions on colors and fonts are mine. I use this theme (or one of its siblings) daily.
 
 ## License
 MIT
