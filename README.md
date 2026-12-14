@@ -1,0 +1,28 @@
+# DigitVaultLoot-HLERUC
+
+![DigitVaultLoot-HLERUC](screenshot.png)
+
+A dark Obsidian theme on a cool slate gray, with heading colors inspired by loot-rarity colors.
+PDF export prints dark text on white.
+
+| Heading | Rarity | Color |
+|---|---|---|
+| H1 and note title | Heirloom | `#e6cc80` |
+| H2 | Legendary | `#f39a2b` |
+| H3 | Epic | `#c46be8` |
+| H4 | Rare | `#5aa2ff` |
+| H5 | Uncommon | `#5fd35a` |
+| H6 | Common | `#eeeeee` |
+
+## Fonts
+The theme loads nothing from the network. It uses these fonts if installed, and falls back otherwise:
+
+- Atkinson Hyperlegible Mono (notes, in both editing and reading views, and code)
+- Atkinson Hyperlegible Next (interface and PDF export)
+- Share Tech Mono (headings)
+
+## AI disclosure
+Claude Code was used to plan, organize, build and do initial testing of this theme. The theme itself, and the decisions on colors and fonts are mine. I use these themes daily.
+
+## License
+MIT
